@@ -550,8 +550,8 @@ importers:
   packages/mailer:
     dependencies:
       nodemailer:
-        specifier: ^10.2.1
-        version: 10.6.11
+        specifier: ^11.0.0
+        version: 11.4.1
     devDependencies:
       '@types/node':
         specifier: ^26.6.5
@@ -2634,8 +2634,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  nodemailer@10.6.11:
-    resolution: {integrity: sha512-Y5u2wkYQx/PmCG7UdN35eBSbp6SZV4fk59TRmgSWtqDFgoSZyOJI1tbCeCmyTUQGq/tmlS4Wl2an/reKg/g71Q==}
+  nodemailer@11.4.1:
+    resolution: {integrity: sha512-Vfj6SpGMgdMBoWm9YD3Z90aNNc8Aln5fUYFeaBebKzcAsgTJ1oBqqW/QqtQOHVbBlyMkl+6W/1ms2B7tz7K+zg==}
     engines: {node: '>=20.0.0'}
 
   object-assign@4.1.1:
@@ -5144,7 +5144,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  nodemailer@10.6.11: {}
+  nodemailer@11.4.1: {}
 
   object-assign@4.1.1: {}
 
