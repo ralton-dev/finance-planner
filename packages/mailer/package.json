@@ -14,7 +14,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "nodemailer": "^10.2.1"
+    "nodemailer": "^11.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.5",
